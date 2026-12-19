@@ -20,6 +20,10 @@ Antes de confiar en un instalador conviene saber qué hace. Inspector se abre pr
 
 Solo observa y copia: no ejecuta nada por su cuenta. Está hecho para usarse **dentro de una máquina virtual**, nunca en el equipo de trabajo.
 
+<p align="center"><img src="images/panel.png" alt="Inspector: línea de tiempo con copias, registro, procesos, red y papelera" width="100%"></p>
+
+<p align="center"><sub>Captura de la interfaz con eventos de demostración.</sub></p>
+
 ## Qué vigila
 
 | Módulo | Qué registra |
